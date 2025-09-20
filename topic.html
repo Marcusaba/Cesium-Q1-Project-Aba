@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <link rel="stylesheet"
+         href="style.css">
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto auto;
+            gap: 10px;
+            width: 80%;
+            margin: 20px auto;
+        }
+        .image-box, .text-box {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 20px;
+
+            height: 150px;
+        }
+        .large-image {
+            grid-column: 1 / span 3;
+        }
+        .bottom-row {
+            grid-column: 1 / span 3;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 10px;
+        }
+        .bottom-image, .bottom-text {
+            border: 1px solid #000;
+            text-align: center;
+            padding: 20px;
+            height: 150px; 
+        }
+    </style>
+</head>
+<body class="BG"></body>
+<body>
+
+<div class="container">
+    <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVYBA1IR8yyyLfECoRwNs_0San5wBWT9KioA&s" alt="Image 1"></div>
+    <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKenqjz-ZtF-gwK06RRWxnWzB90YCsSwqPlQ&s" alt="Image 2"></div>
+    <div class="image-box"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2ymYdc7nkTjKkfi84KY0wwVJI1KnY0K3vKw&s" alt="Image 3"></div>
+
+    <div class="image-box large-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjHLpJw_loU5RlDS7I8tJ7CaULhmEbcgi90g&s" alt="Large Image"></div>
+
+    <div class="bottom-row">
+        <div class="text-box bottom-text">Gun violence threatens the safety of children across communities. To protect them, stronger gun control laws, secure storage practices, and increased mental health support are essential. Schools and neighborhoods must become safe spaces. Society must prioritize children’s lives over weapons, ensuring a future where kids grow, learn, and live without fear.</div>
+        <div class="text-box bottom-text">Each year, police recover hundreds of thousands of guns, many used in crimes or found on the streets. This alarming number highlights the urgent need for stronger gun control and better enforcement. To protect children, we must reduce gun access, support community safety efforts, and prioritize prevention over reaction.</div>
+        <div class="text-box bottom-text">Gun violence inflicts far more than fatalities—it wounds thousands annually, causing lifelong physical, psychological, and economic harm. Survivors often endure hospital stays, rehabilitation, trauma, and disability. Nonfatal injuries happen at roughly double the rate of deaths. Protecting children demands policies that prevent both death and injury, through safety, intervention, and support.</div>
+    </div>
+
+    <div class = "bottom-row">
+      <div class="image-box bottom-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTICiWE1GTKJDVyHqTl72KULozv-_3DeU_gaw&s" alt="Image 5"></div>
+      <div class="image-box bottom-image"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWHFyCIgMqyOiYypA10rhWbuE-YBz8h96QFA&s" alt="Image 6"></div>
+    </div>
+</div>
+
+</body>
+</html>

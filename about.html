@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Layout</title>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+
+        body {
+            font-family: sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto auto;
+            gap: 30px;
+            width: 90%;
+            max-width: 1200px;
+            background-color: #fff;
+            padding: 40px;
+            border: 2px solid #ccc;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        .box {
+            border: 3px solid #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #fff;
+            box-sizing: border-box;
+            font-size: 1.2em;
+        }
+        .image-box {
+            position: relative;
+        }
+        .small-square-box {
+            height: 300px;
+        }
+        .large-rectangular-box {
+            grid-column: 1 / span 3;
+            height: 450px;
+            border-width: 4px;
+        }
+        .text-box {
+            height: 200Spx;
+            border-color: #a0a0a0;
+        }
+        .box p {
+            margin: 0;
+            color: #888;
+            font-size: 1em; 
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Grade 9 - Schedule</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>TIME</th>
+                <th>MONDAY</th>
+                <th>TUESDAY</th>
+                <th>WEDNESDAY</th>
+                <th>THURSDAY</th>
+                <th>FRIDAY</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>07:15 - 08:05</td>
+                <td>Flag Ceremony</td>
+                <td>Values Ed 3</td>
+                <td>Bio 1</td>
+                <td>Socsci 3</td>
+                <td>ALP</td>
+            </tr>
+            <tr>
+                <td>08:10 - 09:00</td>
+                <td>HRA</td>
+                <td>Bio 1</td>
+                <td>Bio 1</td>
+                <td>English 3</td>
+                <td>ALP</td>
+            </tr>
+            <tr>
+                <td>09:05 - 09:55</td>
+                <td>Filipino 3</td>
+                <td>PE 3</td>
+                <td>Comsci 3</td>
+                <td>Comsci 3</td>
+                <td>Socsci 3</td>
+            </tr>
+            <tr>
+                <td>09:55 - 10:25</td>
+                <td colspan="5">Morning Break</td>
+            </tr>
+            <tr>
+                <td>10:25 - 11:15</td>
+                <td>Math 3</td>
+                <td>Filipino 3</td>
+                <td>Filipino 3</td>
+                <td>Chem 1</td>
+                <td>Math 3</td>
+            </tr>
+            <tr>
+                <td>11:20 - 12:10</td>
+                <td>Chem 1</td>
+                <td>Comsci 3</td>
+                <td>Chem 1</td>
+                <td>Math 3</td>
+                <td>English 3</td>
+            </tr>
+            <tr>
+                <td>12:10 - 01:00</td>
+                <td colspan="5">Lunch Break</td>
+            </tr>
+            <tr>
+                <td>01:00 - 01:50</td>
+                <td>Phys 1</td>
+                <td>Phys 1</td>
+                <td>Stat 1</td>
+                <td>Values Ed 3</td>
+                <td>Wellness Period</td>
+            </tr>
+            <tr>
+                <td>01:55 - 02:45</td>
+                <td>Music 3</td>
+                <td>English 3</td>
+                <td>Health 3</td>
+                <td>Stat 1</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>02:50 - 03:40</td>
+                <td>Socsci 3</td>
+                <td>Stat 1</td>
+                <td>Phys 1</td>
+                <td>Consultation Period</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>03:45 - 04:15</td>
+                <td>Consultation Period</td>
+                <td>Consultation Period</td>
+                <td>Consultation Period</td>
+                <td>Consultation Period</td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>04:15 - 04:45</td>
+                <td colspan="5">Wellness Period</td>
+            </tr>
+        </tbody>
+    </table>
+
+   <div class="container">
+    <div class="box image-box small-square-box">
+        <img src="https://t4.ftcdn.net/jpg/06/21/01/83/360_F_621018346_huxTgW2x1AWWoDyiQVxjY3KLRu6j6XV5.jpg" alt="Image 1" style="max-width: 90%; max-height: 90%;">
+    </div>
+    <div class="box image-box small-square-box">
+        <img src="https://i1.sndcdn.com/artworks-6xPdcoLHodYl5wMU-eyXHyg-t500x500.jpg" alt="Image 2" style="max-width: 90%; max-height: 90%;">
+    </div>
+    <div class="box image-box small-square-box">
+        <img src="https://photos.peopleimages.com/picture/202301/2599440-gangster-hands-or-holding-gun-on-studio-background-in-dark-secret-spy-isolated-mafia-leadership-or-crime-lord-security.-model-man-or-hitman-weapon-in-suit-fashion-clothes-or-bodyguard-aesthetic-fit_400_400.jpg" alt="Image 3" style="max-width: 90%; max-height: 90%;">
+    </div>
+
+    <div class="box image-box large-rectangular-box">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f7/M16_and_AK-47_comparison.png" alt="Image 4" style="max-width: 90%; max-height: 90%;">
+    </div>
+        <div class="box text-box small-square-box">
+            <p>My name is Marcus Aba, and I am 13 years old. I strongly believe that gun violence has no place in our world. Every day, I see news about children getting hurt or killed because of guns, and it breaks my heart. No one should have to live in fear, especially kids.</p>
+        </div>
+        <div class="box text-box small-square-box">
+            <p>Even though I'm young, I know I can make a difference. I'm a scholar who works hard in school, and I use my skills to create websites that spread awareness and support important causes. I believe technology and education are powerful tools to inspire change.</p>
+        </div>
+        <div class="box text-box small-square-box">
+            <p>I'm not just waiting for adults to fix things—I'm ready to protect the world, starting now. I want to use my voice, my talents, and my passion to help end gun violence. Whether it's through websites,school projects and others.</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
